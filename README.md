@@ -11,4 +11,9 @@
 - ⚡ Fun fact: **Koalas have fingerprints that look remarkably like human ones**
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------
-                                              <a href="https://www.linkedin.com/in/aditya-tripathi-b91674223/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="20" align="center" /></a>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-tripathi-b91674223/">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="32" height="32" />
+  </a>
+</p>
